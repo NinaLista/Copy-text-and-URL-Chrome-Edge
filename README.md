@@ -36,7 +36,7 @@ A local, offline browser extension that lets you select text on webpages, copy i
 1. Select text on any webpage
 2. Right-click on the selection
 3. Choose "Copy text with source URL"
-4. Text is copied to clipboard with URL appended
+4. Text is copied to the clipboard with the source URL appended (ready to paste where you need it)
 
 ### Method 2: Extension Popup (Alternative)
 1. Select text on a webpage
@@ -88,4 +88,5 @@ Edit `background.js` to change:
 ## License
 
 MIT License - feel free to use and modify as needed.
+
 
